@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coax-args"
+version = "0.1.0"
+description = "Repair & coerce LLM tool-call arguments to match your JSON Schema. Zero deps."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Roland Nguyen", email = "rolandnguyenhqld@outlook.com" }]
+keywords = ["llm", "agents", "tool-calling", "function-calling", "json-schema", "coercion", "anthropic", "openai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/oavlloh-wq/coax"
+Repository = "https://github.com/oavlloh-wq/coax"
+Issues = "https://github.com/oavlloh-wq/coax/issues"
+
+[project.scripts]
+coax = "coax.__main__:main"
+
+[tool.setuptools]
+packages = ["coax"]
